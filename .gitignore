@@ -13,3 +13,16 @@ quartus_project/incremental_db/
 systolic_cpp
 
 # Fichiers temporaires
+# Résultats et exécutables générés
+output.txt
+systolic_sim
+
+# Ancien fichier incomplet
+systolic_array_top.incomplet
+
+# Fichiers Quartus générés
+quartus_project/*.done
+quartus_project/*.smsg
+quartus_project/*.jdi
+quartus_project/*.pin
+quartus_project/*.pof
