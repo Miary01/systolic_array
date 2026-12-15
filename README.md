@@ -1,6 +1,6 @@
 # Multiplication matricielle par réseau systolique
 
-**Université d'Antananarivo — M I T** 
+**Université d'Antananarivo - M I T** 
 Auteurs : **RAMANAVAHY ANDRIANJAFY Miaritiana Emile** & **PABLO Y IARIVO Hendrinimerina**
 
 **Conception en Verilog, simulation et implémentation sur FPGA**
