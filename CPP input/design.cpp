@@ -102,5 +102,5 @@ void initializeData(int A[4][4], int B[4][4]) {
     cout << "\nData initialization completed...\n";
 }
 void execute_systolic(){
-    system("..\\..\\bin\\vvp systolic");
+    system("vvp systolic");
 }

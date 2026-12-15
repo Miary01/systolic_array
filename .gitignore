@@ -1,0 +1,15 @@
+# Quartus : fichiers temporaires
+quartus_project/db/
+quartus_project/incremental_db/
+
+# Fichiers temporaires Quartus
+*.qws
+*.bak
+*.log
+*.tmp
+
+# Compilation C++
+*.o
+systolic_cpp
+
+# Fichiers temporaires
