@@ -16,6 +16,7 @@ systolic_cpp
 # Résultats et exécutables générés
 output.txt
 systolic_sim
+MatrixMultiplier
 
 # Ancien fichier incomplet
 systolic_array_top.incomplet
